@@ -3,7 +3,7 @@ import { StyleSheet, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 
-import { socket } from './src/socket';
+import { socket } from './src/network';
 import { colors } from './src/theme';
 import { initTelegramWebApp, setTelegramBackButton, setTelegramClosingConfirmation } from './src/telegram';
 import HomeScreen from './src/screens/HomeScreen';

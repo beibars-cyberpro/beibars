@@ -5,3 +5,4 @@ dist/
 .DS_Store
 app/src/config.js
 server/public/
+server-php/config.php

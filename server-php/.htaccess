@@ -1,0 +1,9 @@
+# Blocks direct web access to files that should only ever be `require`d by
+# the api/*.php scripts, not opened in a browser directly.
+<FilesMatch "^(config\.php|config\.example\.php|schema\.sql|db\.php)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_autoindex.c>
+    Options -Indexes
+</IfModule>

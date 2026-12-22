@@ -3,6 +3,7 @@ import { View, Text, Pressable, ScrollView, StyleSheet } from 'react-native';
 import { colors, spacing } from '../theme';
 import PlayerList from '../components/PlayerList';
 import { SERVER_URL } from '../config';
+import { TOPICS_PATH } from '../network';
 import { shareRoomCode } from '../shareCode';
 
 const QUESTION_COUNT_OPTIONS = [10, 15, 20];
@@ -58,7 +59,7 @@ export default function LobbyScreen({ room, playerId, onStart, error }) {
   const isHost = room.hostId === playerId;
 
   useEffect(() => {
-    fetch(`${SERVER_URL}/topics`)
+    fetch(`${SERVER_URL}${TOPICS_PATH}`)
       .then((res) => res.json())
       .then((data) => setTopics(data.topics || []))
       .catch(() => setTopics([]));
