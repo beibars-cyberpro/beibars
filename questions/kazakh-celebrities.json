@@ -154,7 +154,7 @@
     "topic": "Kazakh Celebrities",
     "subtopic": "Film & TV",
     "difficulty": "hard",
-    "question": "Which Kazakh actor starred in 'Tomiris' as Alp Er Tunga?",
+    "question": "Which Kazakh actor played Argun in the historical film 'Tomiris'?",
     "options": [
       "Adil Akhmetov",
       "Sanjar Madi",
@@ -162,7 +162,7 @@
       "Azamat Nigmanov"
     ],
     "correctIndex": 0,
-    "explanation": "Adil Akhmetov played Alp Er Tunga in the historical film 'Tomiris'."
+    "explanation": "Adil Akhmetov played the character Argun in the historical film 'Tomiris'."
   },
   {
     "id": "kzceleb-012",
@@ -349,11 +349,11 @@
     "topic": "Kazakh Celebrities",
     "subtopic": "Music",
     "difficulty": "hard",
-    "question": "Which Kazakh singer represented Kazakhstan at Eurovision 2019?",
+    "question": "Which Kazakh singer represented Kazakhstan at Junior Eurovision 2019?",
     "options": [
       "Daneliya Tuleshova",
       "Dimash Qudaibergen",
-      "Dima Kudaibergen",
+      "Moldanazar",
       "RaiM"
     ],
     "correctIndex": 0,
@@ -611,8 +611,8 @@
       "Sanjar Madi",
       "Daniyar Alshinov"
     ],
-    "correctIndex": 1,
-    "explanation": "Nurlan Alimzhanov starred in the Kazakh film 'The Road to Mother'."
+    "correctIndex": 0,
+    "explanation": "Adil Akhmetov starred in the Kazakh film 'The Road to Mother'."
   },
   {
     "id": "kzceleb-042",
@@ -621,13 +621,13 @@
     "difficulty": "hard",
     "question": "Which Kazakh actress starred in 'Harmony Lessons'?",
     "options": [
-      "Dinara Baktybaeva",
+      "Anelya Adilbekova",
       "Samal Yeslyamova",
       "Almira Tursyn",
       "Aisulu Azimbayeva"
     ],
     "correctIndex": 0,
-    "explanation": "Dinara Baktybaeva starred in the acclaimed Kazakh film 'Harmony Lessons'."
+    "explanation": "Anelya Adilbekova starred in the acclaimed Kazakh film 'Harmony Lessons'."
   },
   {
     "id": "kzceleb-043",
@@ -1219,7 +1219,7 @@
     "topic": "Kazakh Celebrities",
     "subtopic": "Sport",
     "difficulty": "hard",
-    "question": "Which Kazakh tennis player won the 2021 French Open women's doubles title?",
+    "question": "Which Kazakh tennis player won the 2023 US Open mixed doubles title?",
     "options": [
       "Elena Rybakina",
       "Anna Danilina",
@@ -1227,14 +1227,14 @@
       "Zarina Diyas"
     ],
     "correctIndex": 1,
-    "explanation": "Anna Danilina, representing Kazakhstan, won the women's doubles title at the 2021 French Open."
+    "explanation": "Anna Danilina won the 2023 US Open mixed doubles title with Harri Heliövaara, a first for Kazakhstan."
   },
   {
     "id": "kzceleb-083",
     "topic": "Kazakh Celebrities",
     "subtopic": "Sport",
     "difficulty": "medium",
-    "question": "Which Kazakh athlete won Olympic gold in the men's 81 kg judo category in 2024?",
+    "question": "Which Kazakh athlete won Olympic gold in the men's 60 kg judo category in 2024?",
     "options": [
       "Yeldos Smetov",
       "Daniyar Yeleussinov",
@@ -1242,7 +1242,7 @@
       "Alexandre Vinokourov"
     ],
     "correctIndex": 0,
-    "explanation": "Yeldos Smetov won Olympic gold in judo's men's 60/66 kg range for Kazakhstan, as referenced in the question."
+    "explanation": "Yeldos Smetov won Olympic judo gold in the men's 60 kg category at the 2024 Paris Olympics."
   },
   {
     "id": "kzceleb-084",
@@ -1414,15 +1414,15 @@
     "topic": "Kazakh Celebrities",
     "subtopic": "Sport",
     "difficulty": "hard",
-    "question": "Which Kazakh athlete won the 2016 Olympic women's 69 kg weightlifting gold before its later disqualification?",
+    "question": "Which Kazakh weightlifter lost her 2012 Olympic 75 kg gold to a doping retest?",
     "options": [
       "Zhazira Zhapparkul",
       "Svetlana Podobedova",
       "Zulfiya Chinshanlo",
-      "No Kazakh athlete retained that gold"
+      "Maiya Maneza"
     ],
-    "correctIndex": 3,
-    "explanation": "As the question notes, no Kazakh athlete retained the 2016 women's 69 kg weightlifting gold after later disqualifications."
+    "correctIndex": 1,
+    "explanation": "Svetlana Podobedova's 2012 London Olympics women's 75 kg weightlifting gold was stripped after a later doping retest."
   },
   {
     "id": "kzceleb-096",

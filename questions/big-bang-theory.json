@@ -2361,13 +2361,13 @@
     "difficulty": "medium",
     "question": "Where does Leonard propose marriage to Penny?",
     "options": [
-      "In the university clean room",
+      "In Penny's apartment",
       "At a fancy restaurant",
       "On a rooftop",
       "At Comic-Con"
     ],
     "correctIndex": 0,
-    "explanation": "In a memorable scene, Leonard proposes to Penny inside the university's clean room where he works."
+    "explanation": "After Penny is fired from a film role, Leonard pulls out a ring and proposes to her in her own apartment, and she happily accepts."
   },
   {
     "id": "bbt-159",
@@ -2961,13 +2961,13 @@
     "difficulty": "medium",
     "question": "What issue arises in Raj's short relationship with Claire?",
     "options": [
-      "He wants to define things too fast",
+      "He is secretly dating Emily at the same time",
       "She cheats on him",
       "She moves abroad suddenly",
       "He forgets her birthday"
     ],
     "correctIndex": 0,
-    "explanation": "Raj's eagerness to immediately label and commit to the relationship ends up pushing Claire away."
+    "explanation": "Claire discovers Raj is also seeing Emily at the same time, and his neediness further dooms the relationship."
   },
   {
     "id": "bbt-199",
@@ -4371,13 +4371,13 @@
     "difficulty": "medium",
     "question": "Who typically serves as Dungeon Master during the group's D&D sessions?",
     "options": [
-      "Stuart",
+      "Howard",
       "Sheldon",
       "Leonard",
       "Raj"
     ],
     "correctIndex": 0,
-    "explanation": "Stuart often takes on the role of Dungeon Master, guiding the group's Dungeons & Dragons adventures."
+    "explanation": "Howard usually takes on the role of Dungeon Master, guiding the group's Dungeons & Dragons adventures."
   },
   {
     "id": "bbt-293",
