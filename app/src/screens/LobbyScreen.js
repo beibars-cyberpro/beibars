@@ -21,10 +21,12 @@ const CFA_TOPICS = [
   'Macro & Central Banks',
 ];
 
+// Muted, desaturated tones (blue-gray through olive, ochre and plum) —
+// deliberately not a bright rainbow, to keep the list looking serious.
 const ROW_PALETTE = [
-  '#ef4444', '#f59e0b', '#eab308', '#22c55e', '#10b981',
-  '#14b8a6', '#06b6d4', '#3b82f6', '#6366f1', '#8b5cf6',
-  '#a855f7', '#ec4899', '#f43f5e', '#84cc16',
+  '#3b4a66', '#46577a', '#51647a', '#4f6b63', '#5a7a68',
+  '#6b7a5a', '#7a6b4f', '#7a5a4f', '#7a4f5a', '#6b4f7a',
+  '#564f7a', '#4f5a7a', '#4a5568', '#5a5a5a',
 ];
 
 function colorFor(index) {
@@ -246,7 +248,7 @@ const styles = StyleSheet.create({
   buttonDisabled: { opacity: 0.4 },
   buttonText: { color: '#001018', fontWeight: '800', fontSize: 16 },
   waiting: { color: colors.textMuted, textAlign: 'center', marginTop: spacing.xl },
-  error: { color: colors.incorrect, marginBottom: spacing.md, textAlign: 'center' },
+  error: { color: colors.incorrectText, marginBottom: spacing.md, textAlign: 'center' },
   readyBox: { flex: 1, justifyContent: 'center' },
   summaryBox: { backgroundColor: colors.surface, borderRadius: 14, padding: spacing.lg, marginBottom: spacing.xl },
   summaryLabel: { color: colors.textMuted, fontWeight: '600', marginTop: spacing.sm },
@@ -257,5 +259,5 @@ const styles = StyleSheet.create({
     paddingVertical: 20,
     alignItems: 'center',
   },
-  goButtonText: { color: '#001018', fontWeight: '900', fontSize: 22 },
+  goButtonText: { color: '#ffffff', fontWeight: '900', fontSize: 22 },
 });

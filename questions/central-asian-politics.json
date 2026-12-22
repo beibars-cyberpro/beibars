@@ -217,12 +217,12 @@
     "question": "Which country borders both Kazakhstan and Uzbekistan?",
     "options": [
       "Mongolia",
-      "China",
+      "Kyrgyzstan",
       "Afghanistan",
       "Iran"
     ],
     "correctIndex": 1,
-    "explanation": "China shares a long border with Kazakhstan and is a major trade and investment partner across Central Asia."
+    "explanation": "Kyrgyzstan shares direct borders with both Kazakhstan and Uzbekistan, meeting them near the Fergana Valley."
   },
   {
     "id": "capol-016",
@@ -1491,7 +1491,7 @@
     "difficulty": "hard",
     "question": "Which regional initiative aims to improve trade and connectivity between Central Asian states?",
     "options": [
-      "Central Asian Regional Economic Cooperation",
+      "Central Asia Regional Economic Cooperation",
       "European Coal and Steel Community",
       "USMCA",
       "Pacific Alliance"

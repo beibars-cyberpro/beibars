@@ -88,8 +88,8 @@ const styles = StyleSheet.create({
     marginBottom: spacing.sm,
   },
   resultName: { fontWeight: '700', flex: 1 },
-  correctText: { color: colors.correct },
-  incorrectText: { color: colors.incorrect },
+  correctText: { color: colors.correctText },
+  incorrectText: { color: colors.incorrectText },
   resultDetail: { color: colors.textMuted, marginRight: spacing.sm },
   pointBadge: {
     color: '#001018',

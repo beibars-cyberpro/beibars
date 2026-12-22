@@ -86,7 +86,7 @@ const styles = StyleSheet.create({
     marginBottom: spacing.md,
   },
   codeInput: { textAlign: 'center', fontSize: 24, fontWeight: '800', letterSpacing: 6 },
-  error: { color: colors.incorrect, marginBottom: spacing.md, textAlign: 'center' },
+  error: { color: colors.incorrectText, marginBottom: spacing.md, textAlign: 'center' },
   button: {
     backgroundColor: colors.primary,
     borderRadius: 12,

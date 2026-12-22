@@ -1,15 +1,22 @@
 export const colors = {
-  background: '#0f172a',
-  surface: '#1e293b',
-  surfaceAlt: '#273449',
-  border: '#334155',
-  text: '#f1f5f9',
-  textMuted: '#94a3b8',
-  primary: '#38bdf8',
-  primaryDark: '#0284c7',
-  correct: '#22c55e',
-  incorrect: '#ef4444',
-  optionColors: ['#ef4444', '#3b82f6', '#f59e0b', '#8b5cf6'],
+  background: '#0b1120',
+  surface: '#141b2d',
+  surfaceAlt: '#1c2438',
+  border: '#2a3448',
+  text: '#e5e9f0',
+  textMuted: '#8893a8',
+  primary: '#5f7fb8',
+  primaryDark: '#44628f',
+  correct: '#2f7a34',
+  incorrect: '#a23b37',
+  // Lighter variants for use as plain text color on the dark background
+  // (the darker `correct`/`incorrect` above are tuned for use as solid
+  // button/badge backgrounds with white text, not as text themselves).
+  correctText: '#5fb864',
+  incorrectText: '#d97a76',
+  // Muted, desaturated tones for the 4 answer buttons — distinguishable
+  // without reading as a bright/childish rainbow.
+  optionColors: ['#4a5b7c', '#56614f', '#7a6a4a', '#5c4a6b'],
 };
 
 export const spacing = {
