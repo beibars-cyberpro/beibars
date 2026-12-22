@@ -5,7 +5,7 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 
 import { socket } from './src/socket';
 import { colors } from './src/theme';
-import { initTelegramWebApp } from './src/telegram';
+import { initTelegramWebApp, setTelegramBackButton, setTelegramClosingConfirmation } from './src/telegram';
 import HomeScreen from './src/screens/HomeScreen';
 import LobbyScreen from './src/screens/LobbyScreen';
 import QuestionScreen from './src/screens/QuestionScreen';
@@ -161,6 +161,18 @@ export default function App() {
     setHomeError('');
     setLobbyError('');
   }, []);
+
+  // Telegram Mini App chrome: show its native back button only where
+  // leaving makes sense (the lobby, before a game is underway), and warn
+  // before closing mid-game so a stray swipe doesn't drop a player.
+  useEffect(() => {
+    if (phase === 'lobby') {
+      setTelegramBackButton(true, handlePlayAgain);
+    } else {
+      setTelegramBackButton(false);
+    }
+    setTelegramClosingConfirmation(phase !== 'home');
+  }, [phase, handlePlayAgain]);
 
   let content = null;
   if (phase === 'home') {

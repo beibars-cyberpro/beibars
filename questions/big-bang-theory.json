@@ -844,15 +844,15 @@
     "topic": "TV Shows",
     "subtopic": "The Big Bang Theory",
     "difficulty": "hard",
-    "question": "Leonard's overachieving siblings are a judge and a what?",
+    "question": "What is the profession of Leonard's brother, Michael?",
     "options": [
-      "Rocket scientist",
+      "Tenured law professor",
       "Surgeon",
       "Senator",
       "Novelist"
     ],
     "correctIndex": 0,
-    "explanation": "Leonard's siblings include a federal judge and a rocket scientist, fueling his lifelong feelings of inadequacy."
+    "explanation": "Leonard's younger brother Michael is a tenured law professor at Harvard, one more overachiever in his family."
   },
   {
     "id": "bbt-058",
@@ -1206,13 +1206,13 @@
     "difficulty": "hard",
     "question": "What engineering contribution does Howard often brag about?",
     "options": [
-      "A robotic arm",
+      "The ISS's waste disposal system",
       "A solar panel",
       "A satellite dish",
       "A rocket engine"
     ],
     "correctIndex": 0,
-    "explanation": "Howard frequently brings up having helped design a robotic arm used on space missions as his career highlight."
+    "explanation": "Howard loves to introduce himself as co-designer of the International Space Station's waste disposal system, a toilet."
   },
   {
     "id": "bbt-082",
